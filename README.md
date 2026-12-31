@@ -21,7 +21,7 @@ node bin/gendiff.js --help
 ## Пример
 
 ```sh
-node bin/gendiff.js __fixtures__/file1.json __fixtures__/file2.json
+node bin/gendiff.js examples/file1.json examples/file2.json
 ```
 
 ```text
@@ -50,10 +50,10 @@ node bin/gendiff.js __fixtures__/file1.json __fixtures__/file2.json
 ```sh
 node bin/gendiff.js __fixtures__/before.json __fixtures__/after.yaml
 node bin/gendiff.js --format plain __fixtures__/before.yml __fixtures__/after.yaml
-node bin/gendiff.js -f json __fixtures__/file1.json __fixtures__/file2.yaml
+node bin/gendiff.js -f json examples/file1.json examples/file2.yaml
 ```
 
-В формате `plain` изменение пустой строки во вложенном объекте выглядит так
+Пример изменения пустой строки внутри объекта в формате `plain`
 
 ```text
 Property 'common.setting6.doge.wow' was updated. From '' to 'so much'
@@ -83,6 +83,8 @@ console.log(diff);
 | Вложенные объекты в JSON и YAML | [Смотреть](https://asciinema.org/a/5Of0QO72xUOD1HkF) | [Анимация](docs/gendiff-nested.svg) · [Запись](docs/gendiff-nested.cast) |
 | Текстовое описание изменений | [Смотреть](https://asciinema.org/a/Xddc1iTdRxGWYK60) | [Анимация](docs/gendiff-plain.svg) · [Запись](docs/gendiff-plain.cast) |
 | Дерево изменений в JSON | [Смотреть](https://asciinema.org/a/PRe7QfJj04mVY2Mm) | [Анимация](docs/gendiff-json.svg) · [Запись](docs/gendiff-json.cast) |
+
+Плоские файлы из [исходных демонстраций](https://github.com/vxdbxn18/backend-project-46/tree/11c26506d2397c7d7773b6d60582394c4a1bb804/__fixtures__) теперь лежат в `examples/`. Для повторения команд с `file1` и `file2` используйте пути из примеров выше.
 
 Если внешняя ссылка недоступна, откройте анимацию в таблице или запустите запись локально командой `asciinema play docs/gendiff-plain.cast`.
 

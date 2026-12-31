@@ -1,53 +1,42 @@
 import { readFileSync } from "node:fs";
 import { join, relative } from "node:path";
-import { expect, test } from "vitest";
+import { describe, expect, test } from "vitest";
 import genDiff from "../src/index.js";
 
 const fixture = (name) => join(import.meta.dirname, "..", "__fixtures__", name);
 const expected = (name) => readFileSync(fixture(name), "utf8").trimEnd();
-const first = fixture("file1.json");
-const second = fixture("file2.json");
+const first = fixture("before.json");
+const second = fixture("after.json");
 
-test.each([
-  ["json", "json"],
-  ["yml", "yaml"],
-  ["json", "yaml"],
-  ["yml", "json"],
-])("compares flat %s and %s files in alphabetical order", (left, right) => {
-  const before = fixture(`file1.${left}`);
-  const after = fixture(`file2.${right}`);
-  expect(genDiff(before, after)).toBe(expected("flat.txt"));
-});
-
-const nestedPairs = [
+describe.each([
   ["before.json", "after.json"],
   ["before.yml", "after.yaml"],
   ["before.json", "after.yaml"],
-];
+  ["before.yml", "after.json"],
+])("compare %s and %s", (left, right) => {
+  const before = fixture(left);
+  const after = fixture(right);
 
-test.each(nestedPairs)("compares nested %s and %s", (left, right) => {
-  expect(genDiff(fixture(left), fixture(right))).toBe(expected("stylish.txt"));
-});
+  test("uses stylish by default", () => {
+    expect(genDiff(before, after)).toBe(expected("stylish.txt"));
+  });
 
-test.each(nestedPairs)("describes changes in %s and %s as plain text", (left, right) => {
-  expect(genDiff(fixture(left), fixture(right), "plain")).toBe(expected("plain.txt"));
-});
+  test("supports explicit stylish output", () => {
+    expect(genDiff(before, after, "stylish")).toBe(expected("stylish.txt"));
+  });
 
-test.each(nestedPairs)("returns a JSON tree for %s and %s", (left, right) => {
-  const result = genDiff(fixture(left), fixture(right), "json");
-  expect(JSON.parse(result)).toStrictEqual(JSON.parse(expected("diff.json")));
-});
+  test("describes changes as plain text", () => {
+    expect(genDiff(before, after, "plain")).toBe(expected("plain.txt"));
+  });
 
-test.each(nestedPairs)("supports explicit stylish output for %s and %s", (left, right) => {
-  expect(genDiff(fixture(left), fixture(right), "stylish")).toBe(expected("stylish.txt"));
-});
-
-test("uses stylish by default", () => {
-  expect(genDiff(first, second, "stylish")).toBe(genDiff(first, second));
+  test("preserves values and node types in JSON output", () => {
+    const result = genDiff(before, after, "json");
+    expect(JSON.parse(result)).toStrictEqual(JSON.parse(expected("diff.json")));
+  });
 });
 
 test("omits identical subtrees from plain output", () => {
-  expect(genDiff(fixture("before.json"), fixture("before.yml"), "plain")).toBe("");
+  expect(genDiff(first, fixture("before.yml"), "plain")).toBe("");
 });
 
 test("includes the unsupported output format in the error", () => {
@@ -55,22 +44,32 @@ test("includes the unsupported output format in the error", () => {
 });
 
 test("resolves paths from the current working directory", () => {
-  expect(genDiff(relative(process.cwd(), first), second)).toBe(expected("flat.txt"));
+  expect(genDiff(relative(process.cwd(), first), second)).toBe(expected("stylish.txt"));
 });
 
-test("compares empty configurations", () => {
-  const empty = fixture("empty.json");
-  expect(genDiff(empty, empty)).toBe("{\n}");
-});
+const edge1 = fixture("edge1.json");
+const edge2 = fixture("edge2.json");
 
 test("distinguishes scalar types, missing keys and arrays", () => {
-  expect(genDiff(fixture("edge1.json"), fixture("edge2.json"))).toBe(expected("edge.txt"));
+  expect(genDiff(edge1, edge2)).toBe(expected("edge.txt"));
+});
+
+test("preserves empty mappings and equal arrays in JSON output", () => {
+  const diff = JSON.parse(genDiff(edge1, edge2, "json"));
+  expect(diff).toContainEqual({ key: "empty", type: "nested", children: [] });
+  expect(diff).toContainEqual({ key: "same", type: "unchanged", value: [1, 2] });
+});
+
+test("distinguishes strings and numbers in a nested path", () => {
+  expect(genDiff(edge1, edge2, "plain")).toContain(
+    "Property 'values.zero' was updated. From 0 to '0'",
+  );
 });
 
 test("requires a mapping at the root", () => {
-  expect(() => genDiff(fixture("invalid-root.json"), second)).toThrow(/expected an object/i);
+  expect(() => genDiff(fixture("diff.json"), second)).toThrow(/expected an object/i);
 });
 
 test("rejects unsupported file extensions", () => {
-  expect(() => genDiff(first, fixture("flat.txt"))).toThrow(/unsupported input format/i);
+  expect(() => genDiff(first, fixture("plain.txt"))).toThrow(/unsupported input format/i);
 });

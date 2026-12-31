@@ -1,7 +1,13 @@
 {
-  "zero": "0",
-  "same": [1, 2],
-  "label": 0,
-  "value": false,
-  "new": null
+  "empty": {},
+  "same": [
+    1,
+    2
+  ],
+  "values": {
+    "zero": "0",
+    "label": 0,
+    "value": false,
+    "new": null
+  }
 }
