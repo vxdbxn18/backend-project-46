@@ -1,38 +1,43 @@
-# Вычислитель отличий (JS)
+# Вычислитель отличий
 
-[![hexlet-check](https://github.com/vxdbxn18/backend-project-46/actions/workflows/hexlet-check.yml/badge.svg)](https://github.com/vxdbxn18/backend-project-46/actions)
+[![hexlet-check](https://github.com/vxdbxn18/backend-project-46/actions/workflows/hexlet-check.yml/badge.svg)](https://github.com/vxdbxn18/backend-project-46/actions/workflows/hexlet-check.yml)
 
-Узнаете, как создавать cli приложения, парсить и форматировать данные в json, yaml. Научитесь проектировать архитектуру приложений. А также писать unit-тесты.
-
-Учебный проект Хекслета: https://ru.hexlet.io/programs/backend
-Как это должно работать: https://asciinema.org/a/Pe6QypnLEmFWssNAjCOJN1iii
-
-## Стек
-
-- JavaScript
+`gendiff` сравнивает два файла конфигурации по ключам. Знак `-` показывает прежнее значение, `+` показывает новое. Если значение сохранилось, строка выводится без знака.
 
 ## Установка
 
-<!-- Опишите установку: клонирование, зависимости, переменные окружения -->
+Потребуются Node.js 22.14 или новее и npm.
 
-```bash
+```sh
 git clone https://github.com/vxdbxn18/backend-project-46.git
 cd backend-project-46
+npm ci
+node bin/gendiff.js --help
 ```
 
-## Использование
+Команды ниже можно запускать без глобальной установки. Чтобы использовать короткую команду `gendiff`, выполните `npm link` в корне проекта.
 
-<!-- Добавьте примеры запуска и запись asciinema — именно это смотрит работодатель -->
+## Пример
 
----
+```sh
+node bin/gendiff.js __fixtures__/file1.json __fixtures__/file2.json
+```
 
-<details>
-<summary>Автоматические тесты Хекслета</summary>
+```text
+{
+  - follow: false
+    host: hexlet.io
+  - proxy: 123.234.53.22
+  - timeout: 50
+  + timeout: 20
+  + verbose: true
+}
+```
 
-Тесты запускаются на каждый коммит. За запуск отвечает файл `.github/workflows/hexlet-check.yml` — не удаляйте и не переименовывайте ни его, ни репозиторий.
+Параметр `timeout` изменился с 50 на 20. Ключи `follow` и `proxy` удалены, а `verbose` добавлен.
 
-</details>
+## Демонстрация
 
-## О Хекслете
+[![Сравнение плоских JSON-файлов](docs/gendiff-flat.svg)](docs/gendiff-flat.cast)
 
-[Хекслет](https://ru.hexlet.io/) — школа программирования: авторские программы обучения с практикой, поддержкой наставников и реальными проектами, которые остаются в резюме. Этот репозиторий — один из таких проектов.
+[Запись для asciinema](docs/gendiff-flat.cast) · `asciinema play docs/gendiff-flat.cast`

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="812" height="318" viewBox="0 0 812 318" role="img" aria-labelledby="title description">
+<title id="title">gendiff · flat</title>
+<desc id="description">node bin/gendiff.js __fixtures__/file1.json __fixtures__/file2.json</desc>
+<style>@media (prefers-reduced-motion:no-preference){.r0{animation:a0 11.65s step-end infinite}@keyframes a0{0%{opacity:0}7.039%,100%{opacity:1}}
+.r1{animation:a1 11.65s step-end infinite}@keyframes a1{0%{opacity:0}15.794%,100%{opacity:1}}
+.r2{animation:a2 11.65s step-end infinite}@keyframes a2{0%{opacity:0}18.627%,100%{opacity:1}}
+.r3{animation:a3 11.65s step-end infinite}@keyframes a3{0%{opacity:0}21.459%,100%{opacity:1}}
+.r4{animation:a4 11.65s step-end infinite}@keyframes a4{0%{opacity:0}24.292%,100%{opacity:1}}
+.r5{animation:a5 11.65s step-end infinite}@keyframes a5{0%{opacity:0}27.124%,100%{opacity:1}}
+.r6{animation:a6 11.65s step-end infinite}@keyframes a6{0%{opacity:0}29.957%,100%{opacity:1}}
+.r7{animation:a7 11.65s step-end infinite}@keyframes a7{0%{opacity:0}32.790%,100%{opacity:1}}
+.r8{animation:a8 11.65s step-end infinite}@keyframes a8{0%{opacity:0}35.622%,100%{opacity:1}}
+.r9{animation:a9 11.65s step-end infinite}@keyframes a9{0%{opacity:0}57.082%,100%{opacity:1}}}</style>
+<rect x=".5" y=".5" width="811" height="317" rx="14" fill="#0d1522" stroke="#304058"/>
+<path d="M25 19l7 6-7 6m12 0h8" stroke="#56d9c4" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="60" y="32" fill="#f3f6fa" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="18">Вычислитель отличий</text>
+<g font-family="Consolas,Menlo,DejaVu Sans Mono,monospace" font-size="16">
+<text x="786" y="31" text-anchor="end" fill="#a8bbd5" font-size="15">gendiff · flat</text>
+<rect x="1" y="50" width="810" height="2" fill="#47cdb8"/>
+<g xml:space="preserve">
+<g class="r0" fill="#9bcaff"><text x="26" y="81">$ node bin/gendiff.js __fixtures__/file1.json __fixtures__/file2.json</text></g>
+<g class="r1" fill="#e5ebf5"><text x="26" y="103">{</text></g>
+<g class="r2" fill="#feab9f"><rect x="11" y="112" width="3" height="16" rx="1"/><text x="26" y="125">  - follow: false</text></g>
+<g class="r3" fill="#e5ebf5"><text x="26" y="147">    host: hexlet.io</text></g>
+<g class="r4" fill="#feab9f"><rect x="11" y="156" width="3" height="16" rx="1"/><text x="26" y="169">  - proxy: 123.234.53.22</text></g>
+<g class="r5" fill="#feab9f"><rect x="11" y="178" width="3" height="16" rx="1"/><text x="26" y="191">  - timeout: 50</text></g>
+<g class="r6" fill="#73e4af"><rect x="11" y="200" width="3" height="16" rx="1"/><text x="26" y="213">  + timeout: 20</text></g>
+<g class="r7" fill="#73e4af"><rect x="11" y="222" width="3" height="16" rx="1"/><text x="26" y="235">  + verbose: true</text></g>
+<g class="r8" fill="#e5ebf5"><text x="26" y="257">}</text></g>
+<g class="r9" fill="#61d9c6"><text x="26" y="279">$ </text><rect x="46" y="266" width="8" height="16" rx="1"/></g>
+</g></g></svg>
