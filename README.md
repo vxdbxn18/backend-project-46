@@ -38,6 +38,6 @@ node bin/gendiff.js __fixtures__/file1.json __fixtures__/file2.json
 
 ## Демонстрация
 
-[![Сравнение плоских JSON-файлов](docs/gendiff-flat.svg)](docs/gendiff-flat.cast)
+[![Сравнение плоских JSON-файлов](docs/gendiff-flat.svg)](https://asciinema.org/a/zNgA5L07z0mnk2gE)
 
 [Запись для asciinema](docs/gendiff-flat.cast) · `asciinema play docs/gendiff-flat.cast`
