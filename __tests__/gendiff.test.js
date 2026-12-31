@@ -8,8 +8,15 @@ const expected = (name) => readFileSync(fixture(name), "utf8").trimEnd();
 const first = fixture("file1.json");
 const second = fixture("file2.json");
 
-test("compares flat files in alphabetical order", () => {
-  expect(genDiff(first, second)).toBe(expected("flat.txt"));
+test.each([
+  ["json", "json"],
+  ["yml", "yaml"],
+  ["json", "yaml"],
+  ["yml", "json"],
+])("compares flat %s and %s files in alphabetical order", (left, right) => {
+  const before = fixture(`file1.${left}`);
+  const after = fixture(`file2.${right}`);
+  expect(genDiff(before, after)).toBe(expected("flat.txt"));
 });
 
 test("resolves paths from the current working directory", () => {
