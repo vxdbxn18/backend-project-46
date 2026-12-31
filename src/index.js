@@ -3,7 +3,7 @@ import { extname, resolve } from "node:path";
 import parse from "./parsers.js";
 import isMapping from "./isMapping.js";
 import buildDiff from "./buildDiff.js";
-import stylish from "./formatters/stylish.js";
+import format from "./formatters/index.js";
 
 const readConfig = (filepath) => {
   const absolutePath = resolve(filepath);
@@ -13,9 +13,9 @@ const readConfig = (filepath) => {
   return config;
 };
 
-const genDiff = (firstPath, secondPath) => {
+const genDiff = (firstPath, secondPath, formatName = "stylish") => {
   const diff = buildDiff(readConfig(firstPath), readConfig(secondPath));
-  return stylish(diff);
+  return format(diff, formatName);
 };
 
 export default genDiff;

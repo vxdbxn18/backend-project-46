@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="912" height="384" viewBox="0 0 912 384" role="img" aria-labelledby="title description">
+<title id="title">gendiff · plain</title>
+<desc id="description">node bin/gendiff.js --format plain __fixtures__/before.yml __fixtures__/after.yaml</desc>
+<style>@media (prefers-reduced-motion:no-preference){.r0{animation:a0 13.00s step-end infinite}@keyframes a0{0%{opacity:0}9.077%,100%{opacity:1}}
+.r1{animation:a1 13.00s step-end infinite}@keyframes a1{0%{opacity:0}16.923%,100%{opacity:1}}
+.r2{animation:a2 13.00s step-end infinite}@keyframes a2{0%{opacity:0}19.462%,100%{opacity:1}}
+.r3{animation:a3 13.00s step-end infinite}@keyframes a3{0%{opacity:0}22.000%,100%{opacity:1}}
+.r4{animation:a4 13.00s step-end infinite}@keyframes a4{0%{opacity:0}24.538%,100%{opacity:1}}
+.r5{animation:a5 13.00s step-end infinite}@keyframes a5{0%{opacity:0}27.077%,100%{opacity:1}}
+.r6{animation:a6 13.00s step-end infinite}@keyframes a6{0%{opacity:0}29.615%,100%{opacity:1}}
+.r7{animation:a7 13.00s step-end infinite}@keyframes a7{0%{opacity:0}32.154%,100%{opacity:1}}
+.r8{animation:a8 13.00s step-end infinite}@keyframes a8{0%{opacity:0}34.692%,100%{opacity:1}}
+.r9{animation:a9 13.00s step-end infinite}@keyframes a9{0%{opacity:0}37.231%,100%{opacity:1}}
+.r10{animation:a10 13.00s step-end infinite}@keyframes a10{0%{opacity:0}39.769%,100%{opacity:1}}
+.r11{animation:a11 13.00s step-end infinite}@keyframes a11{0%{opacity:0}42.308%,100%{opacity:1}}
+.r12{animation:a12 13.00s step-end infinite}@keyframes a12{0%{opacity:0}61.538%,100%{opacity:1}}}</style>
+<rect x=".5" y=".5" width="911" height="383" rx="14" fill="#0d1522" stroke="#304058"/>
+<path d="M25 19l7 6-7 6m12 0h8" stroke="#56d9c4" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="60" y="32" fill="#f3f6fa" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="18">Вычислитель отличий</text>
+<g font-family="Consolas,Menlo,DejaVu Sans Mono,monospace" font-size="16">
+<text x="886" y="31" text-anchor="end" fill="#a8bbd5" font-size="15">gendiff · plain</text>
+<rect x="1" y="50" width="910" height="2" fill="#47cdb8"/>
+<g xml:space="preserve">
+<g class="r0" fill="#9bcaff"><text x="26" y="81">$ node bin/gendiff.js --format plain __fixtures__/before.yml __fixtures__/after.yaml</text></g>
+<g class="r1" fill="#73e4af"><rect x="11" y="90" width="3" height="16" rx="1"/><text x="26" y="103">Property 'common.follow' was added with value: false</text></g>
+<g class="r2" fill="#feab9f"><rect x="11" y="112" width="3" height="16" rx="1"/><text x="26" y="125">Property 'common.setting2' was removed</text></g>
+<g class="r3" fill="#facc83"><rect x="11" y="134" width="3" height="16" rx="1"/><text x="26" y="147">Property 'common.setting3' was updated. From true to null</text></g>
+<g class="r4" fill="#73e4af"><rect x="11" y="156" width="3" height="16" rx="1"/><text x="26" y="169">Property 'common.setting4' was added with value: 'blah blah'</text></g>
+<g class="r5" fill="#73e4af"><rect x="11" y="178" width="3" height="16" rx="1"/><text x="26" y="191">Property 'common.setting5' was added with value: [complex value]</text></g>
+<g class="r6" fill="#facc83"><rect x="11" y="200" width="3" height="16" rx="1"/><text x="26" y="213">Property 'common.setting6.doge.wow' was updated. From '' to 'so much'</text></g>
+<g class="r7" fill="#73e4af"><rect x="11" y="222" width="3" height="16" rx="1"/><text x="26" y="235">Property 'common.setting6.ops' was added with value: 'vops'</text></g>
+<g class="r8" fill="#facc83"><rect x="11" y="244" width="3" height="16" rx="1"/><text x="26" y="257">Property 'group1.baz' was updated. From 'bas' to 'bars'</text></g>
+<g class="r9" fill="#facc83"><rect x="11" y="266" width="3" height="16" rx="1"/><text x="26" y="279">Property 'group1.nest' was updated. From [complex value] to 'str'</text></g>
+<g class="r10" fill="#feab9f"><rect x="11" y="288" width="3" height="16" rx="1"/><text x="26" y="301">Property 'group2' was removed</text></g>
+<g class="r11" fill="#73e4af"><rect x="11" y="310" width="3" height="16" rx="1"/><text x="26" y="323">Property 'group3' was added with value: [complex value]</text></g>
+<g class="r12" fill="#61d9c6"><text x="26" y="345">$ </text><rect x="46" y="332" width="8" height="16" rx="1"/></g>
+</g></g></svg>

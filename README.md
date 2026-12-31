@@ -46,3 +46,5 @@ node bin/gendiff.js __fixtures__/file1.json __fixtures__/file2.json
 [Сравнение YAML-файлов](https://asciinema.org/a/5kuQZ9ksWxwAKfk2) · [Превью](docs/gendiff-yaml.svg) · [Запись](docs/gendiff-yaml.cast)
 
 [Сравнение вложенных данных JSON и YAML](https://asciinema.org/a/5Of0QO72xUOD1HkF) · [Превью](docs/gendiff-nested.svg) · [Запись](docs/gendiff-nested.cast)
+
+[Описание изменений в формате plain](https://asciinema.org/a/Xddc1iTdRxGWYK60) · [Превью](docs/gendiff-plain.svg) · [Запись](docs/gendiff-plain.cast)

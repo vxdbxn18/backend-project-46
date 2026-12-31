@@ -10,7 +10,7 @@ Compares two configuration files and shows a difference.
 
 Options:
   -V, --version        output the version number
-  -f, --format <type>  output format (default: "stylish")
+  -f, --format <type>  output format: stylish, plain (default: "stylish")
   -h, --help           display help for command`;
 
 const main = () => {
@@ -18,7 +18,7 @@ const main = () => {
     options: {
       help: { type: "boolean", short: "h" },
       version: { type: "boolean", short: "V" },
-      format: { type: "string", short: "f" },
+      format: { type: "string", short: "f", default: "stylish" },
     },
     allowPositionals: true,
   });

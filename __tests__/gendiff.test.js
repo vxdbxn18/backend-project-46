@@ -29,6 +29,22 @@ test.each(nestedPairs)("compares nested %s and %s", (left, right) => {
   expect(genDiff(fixture(left), fixture(right))).toBe(expected("stylish.txt"));
 });
 
+test.each(nestedPairs)("describes changes in %s and %s as plain text", (left, right) => {
+  expect(genDiff(fixture(left), fixture(right), "plain")).toBe(expected("plain.txt"));
+});
+
+test("uses stylish by default", () => {
+  expect(genDiff(first, second, "stylish")).toBe(genDiff(first, second));
+});
+
+test("omits identical subtrees from plain output", () => {
+  expect(genDiff(fixture("before.json"), fixture("before.yml"), "plain")).toBe("");
+});
+
+test("includes the unsupported output format in the error", () => {
+  expect(() => genDiff(first, second, "xml")).toThrow(/xml/);
+});
+
 test("resolves paths from the current working directory", () => {
   expect(genDiff(relative(process.cwd(), first), second)).toBe(expected("flat.txt"));
 });
