@@ -10,7 +10,7 @@ Compares two configuration files and shows a difference.
 
 Options:
   -V, --version        output the version number
-  -f, --format <type>  output format: stylish, plain (default: "stylish")
+  -f, --format <type>  output format: stylish, plain, json (default: "stylish")
   -h, --help           display help for command`;
 
 const main = () => {

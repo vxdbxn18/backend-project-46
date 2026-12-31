@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="842" height="758" viewBox="0 0 842 758" role="img" aria-labelledby="title description">
+<title id="title">gendiff · json</title>
+<desc id="description">node bin/gendiff.js -f json __fixtures__/file1.json __fixtures__/file2.yaml</desc>
+<style>@media (prefers-reduced-motion:no-preference){.r0{animation:a0 14.71s step-end infinite}@keyframes a0{0%{opacity:0}8.022%,100%{opacity:1}}
+.r1{animation:a1 14.71s step-end infinite}@keyframes a1{0%{opacity:0}14.956%,100%{opacity:1}}
+.r2{animation:a2 14.71s step-end infinite}@keyframes a2{0%{opacity:0}16.218%,100%{opacity:1}}
+.r3{animation:a3 14.71s step-end infinite}@keyframes a3{0%{opacity:0}17.481%,100%{opacity:1}}
+.r4{animation:a4 14.71s step-end infinite}@keyframes a4{0%{opacity:0}18.743%,100%{opacity:1}}
+.r5{animation:a5 14.71s step-end infinite}@keyframes a5{0%{opacity:0}20.006%,100%{opacity:1}}
+.r6{animation:a6 14.71s step-end infinite}@keyframes a6{0%{opacity:0}21.268%,100%{opacity:1}}
+.r7{animation:a7 14.71s step-end infinite}@keyframes a7{0%{opacity:0}22.531%,100%{opacity:1}}
+.r8{animation:a8 14.71s step-end infinite}@keyframes a8{0%{opacity:0}23.793%,100%{opacity:1}}
+.r9{animation:a9 14.71s step-end infinite}@keyframes a9{0%{opacity:0}25.056%,100%{opacity:1}}
+.r10{animation:a10 14.71s step-end infinite}@keyframes a10{0%{opacity:0}26.318%,100%{opacity:1}}
+.r11{animation:a11 14.71s step-end infinite}@keyframes a11{0%{opacity:0}27.581%,100%{opacity:1}}
+.r12{animation:a12 14.71s step-end infinite}@keyframes a12{0%{opacity:0}28.843%,100%{opacity:1}}
+.r13{animation:a13 14.71s step-end infinite}@keyframes a13{0%{opacity:0}30.106%,100%{opacity:1}}
+.r14{animation:a14 14.71s step-end infinite}@keyframes a14{0%{opacity:0}31.368%,100%{opacity:1}}
+.r15{animation:a15 14.71s step-end infinite}@keyframes a15{0%{opacity:0}32.631%,100%{opacity:1}}
+.r16{animation:a16 14.71s step-end infinite}@keyframes a16{0%{opacity:0}33.893%,100%{opacity:1}}
+.r17{animation:a17 14.71s step-end infinite}@keyframes a17{0%{opacity:0}35.156%,100%{opacity:1}}
+.r18{animation:a18 14.71s step-end infinite}@keyframes a18{0%{opacity:0}36.418%,100%{opacity:1}}
+.r19{animation:a19 14.71s step-end infinite}@keyframes a19{0%{opacity:0}37.681%,100%{opacity:1}}
+.r20{animation:a20 14.71s step-end infinite}@keyframes a20{0%{opacity:0}38.943%,100%{opacity:1}}
+.r21{animation:a21 14.71s step-end infinite}@keyframes a21{0%{opacity:0}40.206%,100%{opacity:1}}
+.r22{animation:a22 14.71s step-end infinite}@keyframes a22{0%{opacity:0}41.468%,100%{opacity:1}}
+.r23{animation:a23 14.71s step-end infinite}@keyframes a23{0%{opacity:0}42.731%,100%{opacity:1}}
+.r24{animation:a24 14.71s step-end infinite}@keyframes a24{0%{opacity:0}43.993%,100%{opacity:1}}
+.r25{animation:a25 14.71s step-end infinite}@keyframes a25{0%{opacity:0}45.256%,100%{opacity:1}}
+.r26{animation:a26 14.71s step-end infinite}@keyframes a26{0%{opacity:0}46.518%,100%{opacity:1}}
+.r27{animation:a27 14.71s step-end infinite}@keyframes a27{0%{opacity:0}47.781%,100%{opacity:1}}
+.r28{animation:a28 14.71s step-end infinite}@keyframes a28{0%{opacity:0}49.043%,100%{opacity:1}}
+.r29{animation:a29 14.71s step-end infinite}@keyframes a29{0%{opacity:0}66.039%,100%{opacity:1}}}</style>
+<rect x=".5" y=".5" width="841" height="757" rx="14" fill="#0d1522" stroke="#304058"/>
+<path d="M25 19l7 6-7 6m12 0h8" stroke="#56d9c4" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="60" y="32" fill="#f3f6fa" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="18">Вычислитель отличий</text>
+<g font-family="Consolas,Menlo,DejaVu Sans Mono,monospace" font-size="16">
+<text x="816" y="31" text-anchor="end" fill="#a8bbd5" font-size="15">gendiff · json</text>
+<rect x="1" y="50" width="840" height="2" fill="#47cdb8"/>
+<g xml:space="preserve">
+<g class="r0" fill="#9bcaff"><text x="26" y="81">$ node bin/gendiff.js -f json __fixtures__/file1.json __fixtures__/file2.yaml</text></g>
+<g class="r1" fill="#e5ebf5"><text x="26" y="103">[</text></g>
+<g class="r2" fill="#e5ebf5"><text x="26" y="125">  {</text></g>
+<g class="r3" fill="#e5ebf5"><text x="26" y="147">    "key": "follow",</text></g>
+<g class="r4" fill="#e5ebf5"><text x="26" y="169">    "type": "removed",</text></g>
+<g class="r5" fill="#e5ebf5"><text x="26" y="191">    "value": false</text></g>
+<g class="r6" fill="#e5ebf5"><text x="26" y="213">  },</text></g>
+<g class="r7" fill="#e5ebf5"><text x="26" y="235">  {</text></g>
+<g class="r8" fill="#e5ebf5"><text x="26" y="257">    "key": "host",</text></g>
+<g class="r9" fill="#e5ebf5"><text x="26" y="279">    "type": "unchanged",</text></g>
+<g class="r10" fill="#e5ebf5"><text x="26" y="301">    "value": "hexlet.io"</text></g>
+<g class="r11" fill="#e5ebf5"><text x="26" y="323">  },</text></g>
+<g class="r12" fill="#e5ebf5"><text x="26" y="345">  {</text></g>
+<g class="r13" fill="#e5ebf5"><text x="26" y="367">    "key": "proxy",</text></g>
+<g class="r14" fill="#e5ebf5"><text x="26" y="389">    "type": "removed",</text></g>
+<g class="r15" fill="#e5ebf5"><text x="26" y="411">    "value": "123.234.53.22"</text></g>
+<g class="r16" fill="#e5ebf5"><text x="26" y="433">  },</text></g>
+<g class="r17" fill="#e5ebf5"><text x="26" y="455">  {</text></g>
+<g class="r18" fill="#e5ebf5"><text x="26" y="477">    "key": "timeout",</text></g>
+<g class="r19" fill="#e5ebf5"><text x="26" y="499">    "type": "changed",</text></g>
+<g class="r20" fill="#e5ebf5"><text x="26" y="521">    "oldValue": 50,</text></g>
+<g class="r21" fill="#e5ebf5"><text x="26" y="543">    "newValue": 20</text></g>
+<g class="r22" fill="#e5ebf5"><text x="26" y="565">  },</text></g>
+<g class="r23" fill="#e5ebf5"><text x="26" y="587">  {</text></g>
+<g class="r24" fill="#e5ebf5"><text x="26" y="609">    "key": "verbose",</text></g>
+<g class="r25" fill="#e5ebf5"><text x="26" y="631">    "type": "added",</text></g>
+<g class="r26" fill="#e5ebf5"><text x="26" y="653">    "value": true</text></g>
+<g class="r27" fill="#e5ebf5"><text x="26" y="675">  }</text></g>
+<g class="r28" fill="#e5ebf5"><text x="26" y="697">]</text></g>
+<g class="r29" fill="#61d9c6"><text x="26" y="719">$ </text><rect x="46" y="706" width="8" height="16" rx="1"/></g>
+</g></g></svg>

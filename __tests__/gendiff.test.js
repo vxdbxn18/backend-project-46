@@ -33,6 +33,15 @@ test.each(nestedPairs)("describes changes in %s and %s as plain text", (left, ri
   expect(genDiff(fixture(left), fixture(right), "plain")).toBe(expected("plain.txt"));
 });
 
+test.each(nestedPairs)("returns a JSON tree for %s and %s", (left, right) => {
+  const result = genDiff(fixture(left), fixture(right), "json");
+  expect(JSON.parse(result)).toStrictEqual(JSON.parse(expected("diff.json")));
+});
+
+test.each(nestedPairs)("supports explicit stylish output for %s and %s", (left, right) => {
+  expect(genDiff(fixture(left), fixture(right), "stylish")).toBe(expected("stylish.txt"));
+});
+
 test("uses stylish by default", () => {
   expect(genDiff(first, second, "stylish")).toBe(genDiff(first, second));
 });
