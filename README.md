@@ -1,6 +1,7 @@
 # Вычислитель отличий
 
 [![hexlet-check](https://github.com/vxdbxn18/backend-project-46/actions/workflows/hexlet-check.yml/badge.svg)](https://github.com/vxdbxn18/backend-project-46/actions/workflows/hexlet-check.yml)
+[![CI](https://github.com/vxdbxn18/backend-project-46/actions/workflows/ci.yml/badge.svg)](https://github.com/vxdbxn18/backend-project-46/actions/workflows/ci.yml)
 
 `gendiff` сравнивает два файла конфигурации по ключам. Знак `-` показывает прежнее значение, `+` показывает новое. Если значение сохранилось, строка выводится без знака.
 
