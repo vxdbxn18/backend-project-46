@@ -1,6 +1,12 @@
 import { readFileSync } from "node:fs";
+import { extname, resolve } from "node:path";
+import parse from "./parsers.js";
 
-const readConfig = (file) => JSON.parse(readFileSync(file, "utf8"));
+const readConfig = (filepath) => {
+  const absolutePath = resolve(filepath);
+  const format = extname(absolutePath).slice(1).toLowerCase();
+  return parse(readFileSync(absolutePath, "utf8"), format);
+};
 
 const genDiff = (firstPath, secondPath) => {
   const first = readConfig(firstPath);
