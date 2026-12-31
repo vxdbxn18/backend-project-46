@@ -1,1 +1,3 @@
 * text=auto eol=lf
+# An empty string still has a space after the colon in stylish output.
+__fixtures__/stylish.txt whitespace=-blank-at-eol

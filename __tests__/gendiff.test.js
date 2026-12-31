@@ -19,6 +19,16 @@ test.each([
   expect(genDiff(before, after)).toBe(expected("flat.txt"));
 });
 
+const nestedPairs = [
+  ["before.json", "after.json"],
+  ["before.yml", "after.yaml"],
+  ["before.json", "after.yaml"],
+];
+
+test.each(nestedPairs)("compares nested %s and %s", (left, right) => {
+  expect(genDiff(fixture(left), fixture(right))).toBe(expected("stylish.txt"));
+});
+
 test("resolves paths from the current working directory", () => {
   expect(genDiff(relative(process.cwd(), first), second)).toBe(expected("flat.txt"));
 });
@@ -26,6 +36,14 @@ test("resolves paths from the current working directory", () => {
 test("compares empty configurations", () => {
   const empty = fixture("empty.json");
   expect(genDiff(empty, empty)).toBe("{\n}");
+});
+
+test("distinguishes scalar types, missing keys and arrays", () => {
+  expect(genDiff(fixture("edge1.json"), fixture("edge2.json"))).toBe(expected("edge.txt"));
+});
+
+test("requires a mapping at the root", () => {
+  expect(() => genDiff(fixture("invalid-root.json"), second)).toThrow(/expected an object/i);
 });
 
 test("rejects unsupported file extensions", () => {

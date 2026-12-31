@@ -1,0 +1,11 @@
+{
+  - label: 0
+  + label: 0
+  + new: null
+  - off: false
+    same: [1,2]
+  - value: null
+  + value: false
+  - zero: 0
+  + zero: 0
+}
